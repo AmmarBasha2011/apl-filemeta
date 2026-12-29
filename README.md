@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة filemeta للغة APL
 
 مكتبة filemeta للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `filemeta`.
